@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>Nexus AI — Your AI Assistant</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">✦</div><div><b>NEXUS AI</b><small>PERSONAL ASSISTANT</small></div></div>
+      <button class="new-chat" id="newChat">＋ New chat</button>
+      <div class="side-label">YOUR SPACE</div>
+      <button class="side-link active">◉ <span>Assistant</span></button>
+      <div class="side-bottom"><div class="status-dot"></div><span>AI service ready to connect</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Toggle menu">☰</button>
+        <div><span class="eyebrow">YOUR AI WORKSPACE</span><h1>Assistant</h1></div>
+        <div class="top-actions"><span class="model-pill"><i></i> Groq AI</span></div>
+      </header>
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="welcome-icon">✦</div>
+          <p class="eyebrow">WELCOME TO NEXUS</p>
+          <h2>What can I help you<br><em>figure out today?</em></h2>
+          <p class="welcome-copy">Ask questions, brainstorm ideas, write code, or work through a problem.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Explain how the internet works in simple terms."><span>◈</span><b>Explain something</b><small>Make a complex topic simple</small></button>
+            <button class="suggestion" data-prompt="Help me brainstorm a creative project idea."><span>✧</span><b>Brainstorm ideas</b><small>Explore something new</small></button>
+            <button class="suggestion" data-prompt="Write a simple Python program that makes a number guessing game."><span>⌘</span><b>Write some code</b><small>Build and debug projects</small></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="prompt" rows="1" placeholder="Message Nexus AI…" aria-label="Message Nexus AI"></textarea>
+          <button id="send" type="submit" aria-label="Send message"><span>↑</span></button>
+        </form>
+        <p class="disclaimer">AI can make mistakes. Check important information.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
